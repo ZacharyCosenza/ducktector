@@ -1,6 +1,6 @@
-import { AudioClassifier, FilesetResolver } from "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-audio@1.4.0/audio_bundle.mjs";
+import { AudioClassifier, FilesetResolver } from "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-audio@1.1.1/audio_bundle.mjs";
 
-const WASM_PATH = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-audio@1.4.0/wasm";
+const WASM_PATH = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-audio@1.1.1/wasm";
 const MODEL_PATH = "https://storage.googleapis.com/mediapipe-models/audio_classifier/yamnet/float32/1/yamnet.tflite";
 const SAMPLE_RATE = 16000;
 const WINDOW_SAMPLES = 16384; // ~1 s of audio; YAMNet needs 0.975 s
