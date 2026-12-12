@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duck-tector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Duck-tector</h1>
+
+    <div class="scene" id="scene">
+      <svg class="duck" viewBox="0 0 120 100" aria-hidden="true">
+        <path d="M98 64 L116 54 L106 76 Z" fill="#6b5238"/>
+        <ellipse cx="62" cy="70" rx="40" ry="22" fill="#8b6b4a"/>
+        <ellipse cx="70" cy="67" rx="23" ry="12" fill="#6f5539"/>
+        <ellipse cx="34" cy="52" rx="9" ry="4" fill="#fff"/>
+        <circle cx="34" cy="36" r="16" fill="#2e7d32"/>
+        <ellipse cx="14" cy="40" rx="10" ry="5" fill="#f9a825"/>
+        <circle cx="29" cy="32" r="2.5" fill="#111"/>
+      </svg>
+      <svg class="bush" viewBox="0 0 200 100" aria-hidden="true">
+        <circle cx="30" cy="72" r="30" fill="#357a35"/>
+        <circle cx="170" cy="72" r="30" fill="#357a35"/>
+        <circle cx="75" cy="58" r="38" fill="#3f8f3f"/>
+        <circle cx="128" cy="60" r="36" fill="#3f8f3f"/>
+        <circle cx="100" cy="80" r="30" fill="#4caf50"/>
+        <rect x="0" y="85" width="200" height="15" fill="#357a35"/>
+      </svg>
+    </div>
+
+    <p class="score" id="score">0%</p>
+    <button id="toggle">Start listening</button>
+    <p class="status" id="status"></p>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
